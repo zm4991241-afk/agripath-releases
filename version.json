@@ -1,8 +1,8 @@
 {
-  "version_code": 4,
-  "version_name": "0.4.0",
-  "apk_url": "https://github.com/zm4991241-afk/agripath-releases/releases/download/v0.4.0/masar-0.4.0.apk",
-  "notes_ar": "نسخة 0.4.0: الوضع الليلي مقروء في كل شاشة، الهيدر ثابت، المادة اللي لسه بتتكتب بتقول كده، عدّاد عربي صح، وحدة «أنا مصري» لعربي أولى إعدادي، اختيارات الأسئلة موزعة بالتساوي.",
-  "apk_sha256": "5b3fb00c186b37cac6dd968eb87cb335fe73b0913e95e9a83c9eddbf2db9b920",
-  "apk_size": 55375104
+  "version_code": 5,
+  "version_name": "0.5.0",
+  "apk_url": "https://github.com/zm4991241-afk/agripath-releases/releases/download/v0.5.0/masar-0.5.0.apk",
+  "notes_ar": "مسار 0.5.0: المرحلة الإعدادية بقى فيها محتوى كامل — إنجليزي تالتة إعدادي 3 وحدات، علوم تالتة وتانية إعدادي 4 وحدات لكل واحدة، عربي تالتة إعدادي وحدة 1 و2 مع تقييم الوحدة وحصادها، دراسات اجتماعية تالتة إعدادي 4 وحدات وتانية إعدادي وحدة 1.",
+  "apk_sha256": "174bbec0bf170ec66fd959c59d639992dc7e5aa984cab7cd085242789054f2b3",
+  "apk_size": 56085932
 }
