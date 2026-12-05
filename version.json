@@ -1,6 +1,6 @@
 {
-  "version_code": 3,
-  "version_name": "0.3.0",
-  "apk_url": "https://github.com/zm4991241-afk/agripath-releases/releases/download/v0.3.0/masar-0.3.0.apk",
-  "notes_ar": "نسخة 0.3.0: الدرس والاختبارات والسجل والمكتبة، التصحيح الصوتي، الوضع الليلي."
+  "version_code": 4,
+  "version_name": "0.4.0",
+  "apk_url": "https://github.com/zm4991241-afk/agripath-releases/releases/download/v0.4.0/masar-0.4.0.apk",
+  "notes_ar": "نسخة 0.4.0: الوضع الليلي مقروء في كل شاشة، الهيدر ثابت، المادة اللي لسه بتتكتب بتقول كده، عدّاد عربي صح، وحدة «أنا مصري» لعربي أولى إعدادي، اختيارات الأسئلة موزعة بالتساوي."
 }
